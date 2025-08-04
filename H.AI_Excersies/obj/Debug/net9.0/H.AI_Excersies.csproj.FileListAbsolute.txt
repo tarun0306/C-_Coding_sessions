@@ -1,0 +1,14 @@
+/Users/tarunkumarundavalli/Downloads/c#_class_1/H.AI_Excersies/bin/Debug/net9.0/H.AI_Excersies
+/Users/tarunkumarundavalli/Downloads/c#_class_1/H.AI_Excersies/bin/Debug/net9.0/H.AI_Excersies.deps.json
+/Users/tarunkumarundavalli/Downloads/c#_class_1/H.AI_Excersies/bin/Debug/net9.0/H.AI_Excersies.runtimeconfig.json
+/Users/tarunkumarundavalli/Downloads/c#_class_1/H.AI_Excersies/bin/Debug/net9.0/H.AI_Excersies.dll
+/Users/tarunkumarundavalli/Downloads/c#_class_1/H.AI_Excersies/bin/Debug/net9.0/H.AI_Excersies.pdb
+/Users/tarunkumarundavalli/Downloads/c#_class_1/H.AI_Excersies/obj/Debug/net9.0/H.AI_Excersies.GeneratedMSBuildEditorConfig.editorconfig
+/Users/tarunkumarundavalli/Downloads/c#_class_1/H.AI_Excersies/obj/Debug/net9.0/H.AI_Excersies.AssemblyInfoInputs.cache
+/Users/tarunkumarundavalli/Downloads/c#_class_1/H.AI_Excersies/obj/Debug/net9.0/H.AI_Excersies.AssemblyInfo.cs
+/Users/tarunkumarundavalli/Downloads/c#_class_1/H.AI_Excersies/obj/Debug/net9.0/H.AI_Excersies.csproj.CoreCompileInputs.cache
+/Users/tarunkumarundavalli/Downloads/c#_class_1/H.AI_Excersies/obj/Debug/net9.0/H.AI_Excersies.dll
+/Users/tarunkumarundavalli/Downloads/c#_class_1/H.AI_Excersies/obj/Debug/net9.0/refint/H.AI_Excersies.dll
+/Users/tarunkumarundavalli/Downloads/c#_class_1/H.AI_Excersies/obj/Debug/net9.0/H.AI_Excersies.pdb
+/Users/tarunkumarundavalli/Downloads/c#_class_1/H.AI_Excersies/obj/Debug/net9.0/H.AI_Excersies.genruntimeconfig.cache
+/Users/tarunkumarundavalli/Downloads/c#_class_1/H.AI_Excersies/obj/Debug/net9.0/ref/H.AI_Excersies.dll

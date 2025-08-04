@@ -1,0 +1,14 @@
+/Users/tarunkumarundavalli/Downloads/c#_class_1/F.ABC/bin/Debug/net9.0/F.ABC
+/Users/tarunkumarundavalli/Downloads/c#_class_1/F.ABC/bin/Debug/net9.0/F.ABC.deps.json
+/Users/tarunkumarundavalli/Downloads/c#_class_1/F.ABC/bin/Debug/net9.0/F.ABC.runtimeconfig.json
+/Users/tarunkumarundavalli/Downloads/c#_class_1/F.ABC/bin/Debug/net9.0/F.ABC.dll
+/Users/tarunkumarundavalli/Downloads/c#_class_1/F.ABC/bin/Debug/net9.0/F.ABC.pdb
+/Users/tarunkumarundavalli/Downloads/c#_class_1/F.ABC/obj/Debug/net9.0/F.ABC.GeneratedMSBuildEditorConfig.editorconfig
+/Users/tarunkumarundavalli/Downloads/c#_class_1/F.ABC/obj/Debug/net9.0/F.ABC.AssemblyInfoInputs.cache
+/Users/tarunkumarundavalli/Downloads/c#_class_1/F.ABC/obj/Debug/net9.0/F.ABC.AssemblyInfo.cs
+/Users/tarunkumarundavalli/Downloads/c#_class_1/F.ABC/obj/Debug/net9.0/F.ABC.csproj.CoreCompileInputs.cache
+/Users/tarunkumarundavalli/Downloads/c#_class_1/F.ABC/obj/Debug/net9.0/F.ABC.dll
+/Users/tarunkumarundavalli/Downloads/c#_class_1/F.ABC/obj/Debug/net9.0/refint/F.ABC.dll
+/Users/tarunkumarundavalli/Downloads/c#_class_1/F.ABC/obj/Debug/net9.0/F.ABC.pdb
+/Users/tarunkumarundavalli/Downloads/c#_class_1/F.ABC/obj/Debug/net9.0/F.ABC.genruntimeconfig.cache
+/Users/tarunkumarundavalli/Downloads/c#_class_1/F.ABC/obj/Debug/net9.0/ref/F.ABC.dll

@@ -1,0 +1,14 @@
+/Users/tarunkumarundavalli/Downloads/c#_class_1/Lyrics/bin/Debug/net9.0/Lyrics
+/Users/tarunkumarundavalli/Downloads/c#_class_1/Lyrics/bin/Debug/net9.0/Lyrics.deps.json
+/Users/tarunkumarundavalli/Downloads/c#_class_1/Lyrics/bin/Debug/net9.0/Lyrics.runtimeconfig.json
+/Users/tarunkumarundavalli/Downloads/c#_class_1/Lyrics/bin/Debug/net9.0/Lyrics.dll
+/Users/tarunkumarundavalli/Downloads/c#_class_1/Lyrics/bin/Debug/net9.0/Lyrics.pdb
+/Users/tarunkumarundavalli/Downloads/c#_class_1/Lyrics/obj/Debug/net9.0/Lyrics.GeneratedMSBuildEditorConfig.editorconfig
+/Users/tarunkumarundavalli/Downloads/c#_class_1/Lyrics/obj/Debug/net9.0/Lyrics.AssemblyInfoInputs.cache
+/Users/tarunkumarundavalli/Downloads/c#_class_1/Lyrics/obj/Debug/net9.0/Lyrics.AssemblyInfo.cs
+/Users/tarunkumarundavalli/Downloads/c#_class_1/Lyrics/obj/Debug/net9.0/Lyrics.csproj.CoreCompileInputs.cache
+/Users/tarunkumarundavalli/Downloads/c#_class_1/Lyrics/obj/Debug/net9.0/Lyrics.dll
+/Users/tarunkumarundavalli/Downloads/c#_class_1/Lyrics/obj/Debug/net9.0/refint/Lyrics.dll
+/Users/tarunkumarundavalli/Downloads/c#_class_1/Lyrics/obj/Debug/net9.0/Lyrics.pdb
+/Users/tarunkumarundavalli/Downloads/c#_class_1/Lyrics/obj/Debug/net9.0/Lyrics.genruntimeconfig.cache
+/Users/tarunkumarundavalli/Downloads/c#_class_1/Lyrics/obj/Debug/net9.0/ref/Lyrics.dll

@@ -1,0 +1,14 @@
+C:\Users\UndavalliT1408\Desktop\c#_class_1\Commentss\bin\Debug\net8.0\Commentss.exe
+C:\Users\UndavalliT1408\Desktop\c#_class_1\Commentss\bin\Debug\net8.0\Commentss.deps.json
+C:\Users\UndavalliT1408\Desktop\c#_class_1\Commentss\bin\Debug\net8.0\Commentss.runtimeconfig.json
+C:\Users\UndavalliT1408\Desktop\c#_class_1\Commentss\bin\Debug\net8.0\Commentss.dll
+C:\Users\UndavalliT1408\Desktop\c#_class_1\Commentss\bin\Debug\net8.0\Commentss.pdb
+C:\Users\UndavalliT1408\Desktop\c#_class_1\Commentss\obj\Debug\net8.0\Commentss.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UndavalliT1408\Desktop\c#_class_1\Commentss\obj\Debug\net8.0\Commentss.AssemblyInfoInputs.cache
+C:\Users\UndavalliT1408\Desktop\c#_class_1\Commentss\obj\Debug\net8.0\Commentss.AssemblyInfo.cs
+C:\Users\UndavalliT1408\Desktop\c#_class_1\Commentss\obj\Debug\net8.0\Commentss.csproj.CoreCompileInputs.cache
+C:\Users\UndavalliT1408\Desktop\c#_class_1\Commentss\obj\Debug\net8.0\Commentss.dll
+C:\Users\UndavalliT1408\Desktop\c#_class_1\Commentss\obj\Debug\net8.0\refint\Commentss.dll
+C:\Users\UndavalliT1408\Desktop\c#_class_1\Commentss\obj\Debug\net8.0\Commentss.pdb
+C:\Users\UndavalliT1408\Desktop\c#_class_1\Commentss\obj\Debug\net8.0\Commentss.genruntimeconfig.cache
+C:\Users\UndavalliT1408\Desktop\c#_class_1\Commentss\obj\Debug\net8.0\ref\Commentss.dll
